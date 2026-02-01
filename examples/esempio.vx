@@ -1,0 +1,79 @@
+// ========================================
+// VladX - File di Esempio
+// ========================================
+
+// Variabili e costanti
+variabile messaggio = "Benvenuto in VladX!";
+costante PI = 3.14159;
+variabile contatore = 0;
+
+stampa(messaggio);
+
+// Funzione semplice
+funzione saluta(nome) {
+  stampa("Ciao, " + nome + "!");
+  ritorna vero;
+}
+
+saluta("Mondo");
+
+// Funzione con calcoli
+funzione calcolaAreaCerchio(raggio) {
+  variabile area = PI * raggio * raggio;
+  ritorna area;
+}
+
+variabile area = calcolaAreaCerchio(5);
+stampa("Area cerchio: " + area);
+
+// Condizionali
+se (contatore == 0) {
+  stampa("Il contatore è zero");
+} altrimenti {
+  stampa("Il contatore non è zero");
+}
+
+// Ciclo mentre
+mentre (contatore < 3) {
+  stampa("Iterazione: " + contatore);
+  contatore++;
+}
+
+// Ciclo per
+stampa("Numeri da 0 a 4:");
+per (variabile i = 0; i < 5; i++) {
+  stampa(i);
+}
+
+// Array
+variabile numeri = [1, 2, 3, 4, 5];
+stampa("Array: " + numeri);
+stampa("Lunghezza: " + lunghezza(numeri));
+
+// Oggetti
+variabile persona = {
+  nome: "Mario",
+  cognome: "Rossi",
+  eta: 30
+};
+stampa("Persona: " + persona);
+stampa("Nome: " + persona.nome);
+
+// Operatori logici
+variabile condizione = vero e non falso;
+stampa("Condizione (vero e non falso): " + condizione);
+
+// Arrow function
+costante somma = (a, b) => a + b;
+stampa("Somma 3 + 4: " + somma(3, 4));
+
+// Funzione ricorsiva
+funzione fattoriale(n) {
+  se (n <= 1) {
+    ritorna 1;
+  }
+  ritorna n * fattoriale(n - 1);
+}
+stampa("Fattoriale di 5: " + fattoriale(5));
+
+stampa("Programma terminato!");

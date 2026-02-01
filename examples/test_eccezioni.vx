@@ -1,0 +1,33 @@
+/**
+ * Test Eccezioni VladX
+ */
+
+stampa("--- Inizio Test Eccezioni ---");
+
+prova {
+    stampa("1. Provo a fare qualcosa...");
+    lancia "Ops! Qualcosa è andato storto.";
+    stampa("Questo non dovrebbe apparire.");
+} cattura (errore) {
+    stampa("2. Catturato errore: " + errore);
+} finalmente {
+    stampa("3. Questo viene eseguito sempre (finalmente).");
+}
+
+stampa("");
+
+prova {
+    stampa("4. Provo divisione per zero (errore runtime)...");
+    variabile x = 10 / 0; // In JS è Infinity, non lancia errore. Proviamo qualcosa che lancia errore.
+    stampa("Risultato: " + x);
+    
+    // Forza errore runtime reale (chiamata a non funzione)
+    variabile nonFunzione = 10;
+    nonFunzione();
+} cattura (err) {
+    stampa("5. Catturato errore runtime: " + err);
+} finalmente {
+    stampa("6. Fine secondo blocco prova.");
+}
+
+stampa("--- Fine Test Eccezioni ---");

@@ -1,0 +1,23 @@
+{
+  "name": "vladx",
+  "version": "1.2.1",
+  "description": "VladX - Linguaggio di programmazione con sintassi italiana",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "bin": {
+    "vladx": "./bin/vladx",
+    "vladpm": "./bin/vladpm"
+  },
+  "scripts": {
+    "start": "node bin/vladx",
+    "repl": "node bin/vladx repl"
+  },
+  "keywords": [
+    "language",
+    "italian",
+    "programming",
+    "interpreter"
+  ],
+  "author": "VladX Team",
+  "license": "MIT"
+}

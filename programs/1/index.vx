@@ -1,0 +1,4 @@
+stampa("Ciao dal programma 1!");
+costante saluti = { matteo: "Ciao!", vlad: "Ehilà!" };
+stampa("Matteo dice: " + saluti.matteo);
+stampa("Vlad dice: " + saluti.vlad);

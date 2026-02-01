@@ -1,0 +1,13 @@
+/**
+ * math.vx - Modulo di esempio
+ */
+
+esporta funzione somma(a, b) {
+    ritorna a + b;
+}
+
+esporta funzione sottrai(a, b) {
+    ritorna a - b;
+}
+
+esporta costante PI = 3.14159;

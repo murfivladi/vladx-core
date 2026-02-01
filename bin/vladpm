@@ -1,0 +1,9 @@
+#!/usr/bin/env node
+
+/**
+ * VladPM - Package Manager per VladX
+ */
+
+const { run } = require('../src/pm/cli.js');
+
+run(process.argv.slice(2));

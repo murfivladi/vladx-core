@@ -1,0 +1,43 @@
+/**
+ * Test Archivio e Sistema
+ */
+
+stampa("--- Test Sistema ---");
+stampa("Piattaforma: " + Sistema.piattaforma);
+stampa("Cartella Corrente: " + Sistema.cartellaCorrente());
+
+stampa("\n--- Test Archivio ---");
+costante fileTest = "test_stdlib.txt";
+costante contenuto = "Questo è un test della StdLib di VladX!";
+
+stampa("Scrittura file...");
+Archivio.scrivi(fileTest, contenuto);
+
+se (Archivio.esiste(fileTest)) {
+    stampa("File creato con successo.");
+    costante letto = Archivio.leggi(fileTest);
+    stampa("Contenuto letto: " + letto);
+    
+    se (letto == contenuto) {
+        stampa("VERIFICA: I contenuti corrispondono.");
+    } altrimenti {
+        stampa("ERRORE: I contenuti NON corrispondono!");
+    }
+    
+    stampa("Eliminazione file...");
+    Archivio.elimina(fileTest);
+    
+    se (!Archivio.esiste(fileTest)) {
+        stampa("File eliminato con successo.");
+    }
+} altrimenti {
+    stampa("ERRORE: Il file non è stato creato!");
+}
+
+stampa("\n--- Esecuzione comando shell ---");
+prova {
+    costante output = Sistema.esegui("ls -l bin/vladx");
+    stampa("Output ls: " + output);
+} cattura (err) {
+    stampa("Errore esecuzione: " + err);
+}

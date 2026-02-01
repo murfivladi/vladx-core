@@ -1,0 +1,10 @@
+#!/usr/bin/env node
+
+/**
+ * VladX CLI Entry Point
+ * Linguaggio di programmazione con sintassi italiana
+ */
+
+const { run } = require('../src/cli/cli.js');
+
+run(process.argv.slice(2));

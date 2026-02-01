@@ -1,0 +1,19 @@
+/**
+ * main.vx - Applicazione che usa i moduli
+ */
+
+importa { somma, sottrai, PI } da "./math.vx";
+
+stampa("Test Moduli VladX");
+stampa("-----------------");
+
+variabile r1 = somma(10, 5);
+stampa("10 + 5 = " + r1);
+
+variabile r2 = sottrai(20, 8);
+stampa("20 - 8 = " + r2);
+
+stampa("Valore di PI: " + PI);
+
+
+stampa("Fine del test.");
